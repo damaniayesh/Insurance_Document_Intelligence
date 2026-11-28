@@ -1,0 +1,2 @@
+{"collection":"insurance_baseline","expected_chunks":106,"indexed_chunks":106,"indexing_latency_seconds":0.9643}
+{"collection":"insurance_advanced","expected_chunks":540,"indexed_chunks":540,"indexing_latency_seconds":4.3628}

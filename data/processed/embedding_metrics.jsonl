@@ -1,0 +1,2 @@
+{"strategy":"Fixed Size","total_embeddings":106,"embedding_dimensions":1536,"api_requests":2,"local_tokens":54278,"api_tokens":54278,"total_latency_seconds":1.442,"average_latency_per_chunk":0.0136,"embeddings_per_second":73.51}
+{"strategy":"Structure Aware","total_embeddings":540,"embedding_dimensions":1536,"api_requests":9,"local_tokens":66047,"api_tokens":66047,"total_latency_seconds":3.8752,"average_latency_per_chunk":0.0072,"embeddings_per_second":139.35}

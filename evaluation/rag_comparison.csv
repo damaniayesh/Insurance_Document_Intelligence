@@ -1,0 +1,11 @@
+strategy,question_id,context_tokens,generation_tokens,latency,valid_citations,invalid_citations,policy_consistency
+Baseline,TEST_001,2678,3201,4.8724,2,0,0.4
+Baseline,TEST_002,2694,3529,6.4454,1,0,0.8
+Baseline,TEST_003,2570,3154,3.3785,1,0,0.2
+Baseline,TEST_004,2646,3371,5.1427,1,0,0.6
+Baseline,TEST_005,2577,3092,2.875,1,0,0.8
+Advanced,TEST_001,2146,3181,13.7299,8,0,1.0
+Advanced,TEST_002,2150,3166,11.8079,3,0,1.0
+Advanced,TEST_003,1939,2751,6.1577,5,0,1.0
+Advanced,TEST_004,1921,2986,10.5335,6,0,1.0
+Advanced,TEST_005,2178,2742,5.7834,1,0,1.0

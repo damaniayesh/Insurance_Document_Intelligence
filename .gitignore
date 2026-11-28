@@ -1,0 +1,43 @@
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+
+# Gradio temporary files
+.gradio/
+flagged/
+
+# Model cache
+.cache/
+.huggingface/
+
+# Duplicate notebook backup
+notebooks/01_Data_Collection_and_Analysis.ipynb

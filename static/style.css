@@ -1,0 +1,257 @@
+
+/* Global theme */
+:root {
+    --background: #181818;
+    --surface: #242424;
+    --composer: #292929;
+    --border: #383838;
+    --text-primary: #F2F2F2;
+    --text-secondary: #A0A0A0;
+    --text-muted: #777777;
+}
+
+body, .gradio-container {
+    background: var(--background) !important;
+    color: var(--text-primary) !important;
+    font-family: "Inter", "Segoe UI", sans-serif !important;
+}
+
+.gradio-container {
+    max-width: 1100px !important;
+    margin: 0 auto !important;
+    padding: 24px !important;
+}
+
+/* Application header */
+#app-header {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+#app-header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    margin: 0;
+}
+
+#app-header p {
+    color: var(--text-secondary);
+    font-size: 13px;
+}
+
+/* Welcome section */
+#welcome-section {
+    text-align: center;
+    padding: 48px 16px 24px;
+}
+
+#welcome-section h1 {
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 600;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+}
+
+#welcome-section p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Policy selection cards */
+.policy-card {
+    background: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+    padding: 22px !important;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+.policy-card:hover {
+    background: #2C2C2C !important;
+    border-color: #606060 !important;
+}
+
+.policy-card h3 {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.policy-card p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Message composer */
+#message-composer {
+    background: var(--composer) !important;
+    border: 1px solid #414141 !important;
+    border-radius: 24px !important;
+    padding: 16px !important;
+}
+
+#question-input,
+#question-input textarea {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: var(--text-primary) !important;
+    font-size: 15px !important;
+}
+
+#question-input textarea::placeholder {
+    color: var(--text-secondary) !important;
+}
+
+/* Send button */
+#send-button {
+    background: #EEEEEE !important;
+    color: #181818 !important;
+    border: none !important;
+    border-radius: 50% !important;
+    width: 42px !important;
+    min-width: 42px !important;
+    height: 42px !important;
+    font-size: 22px !important;
+    padding: 0 !important;
+}
+
+#send-button:hover {
+    background: #FFFFFF !important;
+}
+
+/* Secondary controls */
+#attach-button,
+#new-chat-button {
+    background: transparent !important;
+    color: var(--text-secondary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+}
+
+#attach-button:hover,
+#new-chat-button:hover {
+    background: #303030 !important;
+    color: var(--text-primary) !important;
+}
+
+/* Suggested questions */
+.suggestion-button {
+    background: transparent !important;
+    color: #BBBBBB !important;
+    border: 1px solid #414141 !important;
+    border-radius: 24px !important;
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    padding: 10px 16px !important;
+}
+
+.suggestion-button:hover {
+    background: #303030 !important;
+    color: #FFFFFF !important;
+}
+
+/* Uploaded documents */
+#uploaded-documents {
+    background: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+    padding: 16px !important;
+}
+
+/* Conversation area */
+#conversation {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+#conversation .message.user {
+    background: #303030 !important;
+    border-radius: 20px !important;
+    color: var(--text-primary) !important;
+}
+
+#conversation .message.bot {
+    background: transparent !important;
+    border: none !important;
+    color: var(--text-primary) !important;
+}
+
+#conversation p {
+    line-height: 1.8;
+}
+
+/* Supporting evidence */
+#supporting-evidence {
+    background: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 14px !important;
+    padding: 16px !important;
+}
+
+#supporting-evidence a {
+    color: #DDDDDD !important;
+    text-decoration: underline;
+}
+
+/* Technical details */
+#technical-details {
+    background: transparent !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 12px !important;
+}
+
+/* Footer */
+#app-footer {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 12px;
+    padding: 20px 0;
+}
+
+/* Remove default Gradio footer */
+footer {
+    display: none !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 7px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #444444;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .gradio-container {
+        padding: 12px !important;
+    }
+
+    #welcome-section {
+        padding: 28px 8px 16px;
+    }
+
+    .policy-card {
+        padding: 16px !important;
+    }
+
+    #message-composer {
+        padding: 12px !important;
+    }
+}
+/* Composer and reading refinements */
+#question-input label, #question-input .wrap, #question-input textarea { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+#conversation h3 { margin-top: 24px; }
+#conversation details { border: 1px solid #414141; border-radius: 10px; padding: 12px; }
+#suggestion-heading { text-align: center; }
