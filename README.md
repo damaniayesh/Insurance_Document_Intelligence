@@ -199,23 +199,23 @@ The application supports:
 
 ### Welcome Screen
 
-![Welcome Screen](static/screenshots/welcome_screen.jpeg)
+![Welcome Screen](static/Screenshots/welcome_screen.jpeg)
 
 ### FEMA Policy Search
 
-![FEMA Policy Search](static/screenshots/fema_policy_search.jpeg)
+![FEMA Policy Search](static/Screenshots/fema_policy_search.jpeg)
 
 ### Uploaded Policy Search
 
-![Uploaded Policy Search](static/screenshots/uploaded_policy_search.jpeg)
+![Uploaded Policy Search](static/Screenshots/uploaded_policy_search.jpeg)
 
 ### Supporting Policy Evidence
 
-![Supporting Policy Evidence](static/screenshots/supporting_evidence.jpeg)
+![Supporting Policy Evidence](static/Screenshots/supporting_evidence.jpeg)
 
 ### Performance Metrics
 
-![Performance Metrics](static/screenshots/performance_metrics.jpeg)
+![Performance Metrics](static/Screenshots/performance_metrics.jpeg)
 
 ## Application Performance
 
